@@ -5,6 +5,10 @@ from langchain_groq import ChatGroq
 from sentence_transformers import SentenceTransformer
 import numpy as np
 import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
 
 # -------------------------
 # Custom embeddings wrapper
